@@ -5,6 +5,11 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Dependency floors: `Microsoft.Extensions.*` 10.0.14 to 10.0.16 and
+  `System.Threading.RateLimiting` 10.0.12 to 10.0.16.
+
 ## [0.1.0-alpha.2] - 2026-10-15
 
 ### Security
