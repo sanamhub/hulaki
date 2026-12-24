@@ -21,7 +21,7 @@
     <PackageVersion Include="System.CommandLine" Version="2.0.16" />
     <!-- samples/ only: the README's configuration and OpenTelemetry snippets. -->
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="10.0.16" />
-    <PackageVersion Include="OpenTelemetry" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.0" />
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <!-- Hulaki.Testing ships the contract kit on the core library only, so consumers pick their own
